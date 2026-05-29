@@ -1,0 +1,7 @@
+agent_cli_env
+.venv
+.agent_cli_env
+.env 
+.venv/
+*.code-workspace*
+commom_config/
